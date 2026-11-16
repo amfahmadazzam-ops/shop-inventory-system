@@ -1,0 +1,154 @@
+
+.products-page {
+    font-family: Arial, sans-serif;
+    color: #17243a;
+    max-width: 1250px;
+    margin: 0 auto;
+}
+
+.products-header {
+    margin-bottom: 25px;
+}
+
+.products-header h1 {
+    margin-bottom: 8px;
+    font-size: 30px;
+}
+
+.products-header p {
+    color: #64748b;
+}
+
+.products-card {
+    background: white;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    padding: 25px;
+    margin-bottom: 25px;
+}
+
+.products-card h2 {
+    margin-top: 0;
+    margin-bottom: 20px;
+    font-size: 21px;
+}
+
+.products-form {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.products-form input {
+    flex: 1;
+    min-width: 150px;
+    padding: 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    font-size: 14px;
+}
+
+.products-page button {
+    padding: 10px 14px;
+    border: 1px solid #cbd5e1;
+    border-radius: 7px;
+    background: #f8fafc;
+    cursor: pointer;
+    font-size: 13px;
+}
+
+.products-page button:hover:not(:disabled) {
+    background: #e2e8f0;
+}
+
+.products-page button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.products-page .primary-button {
+    background: #2563eb;
+    color: white;
+    border-color: #2563eb;
+}
+
+.products-page .primary-button:hover:not(:disabled) {
+    background: #1d4ed8;
+}
+
+.products-page .danger-button {
+    color: #dc2626;
+    border-color: #fecaca;
+}
+
+.products-table-wrapper {
+    overflow-x: auto;
+}
+
+.products-table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+.products-table th,
+.products-table td {
+    padding: 15px 12px;
+    border-bottom: 1px solid #e2e8f0;
+    font-size: 14px;
+}
+
+.products-table th {
+    color: #64748b;
+    background: #f8fafc;
+}
+
+.products-actions {
+    display: flex;
+    gap: 7px;
+    flex-wrap: wrap;
+}
+
+.status-active {
+    color: #16a34a;
+    font-weight: bold;
+}
+
+.status-inactive {
+    color: #dc2626;
+    font-weight: bold;
+}
+
+.products-message {
+    padding: 13px 16px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+}
+
+.products-message.success {
+    background: #dcfce7;
+    color: #166534;
+}
+
+.products-message.error {
+    background: #fee2e2;
+    color: #991b1b;
+}
+
+@media (max-width: 700px) {
+    .products-card {
+        padding: 15px;
+    }
+
+    .products-form {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .products-form input {
+        width: 100%;
+        min-width: 0;
+        flex: auto;
+    }
+}

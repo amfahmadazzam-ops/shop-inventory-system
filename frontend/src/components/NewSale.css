@@ -1,0 +1,237 @@
+
+.sale-page {
+    max-width: 1100px;
+    margin: 0 auto;
+    font-family: Arial, sans-serif;
+    color: #17243a;
+}
+
+.sale-header {
+    margin-bottom: 25px;
+}
+
+.sale-header h1 {
+    font-size: 30px;
+    margin-bottom: 8px;
+}
+
+.sale-header p {
+    color: #64748b;
+}
+
+.sale-card {
+    background: white;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    padding: 25px;
+    margin-bottom: 24px;
+}
+
+.sale-card h2 {
+    margin: 0 0 20px;
+    font-size: 21px;
+}
+
+.sale-page input,
+.sale-page select {
+    padding: 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    background: white;
+    font-size: 14px;
+    color: #17243a;
+    min-width: 0;
+}
+
+.sale-page label {
+    display: block;
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+.sale-card > select {
+    width: 100%;
+    max-width: 400px;
+}
+
+.sale-section-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin-bottom: 20px;
+}
+
+.sale-section-header h2 {
+    margin: 0;
+}
+
+.sale-add-line {
+    background: #eaf2ff;
+    color: #2563eb;
+    border: none;
+    border-radius: 7px;
+    padding: 11px 15px;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.sale-line {
+    display: grid;
+    grid-template-columns: minmax(160px, 2fr) minmax(95px, 1fr) minmax(110px, 1fr) auto;
+    align-items: end;
+    gap: 12px;
+    padding: 18px 0;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.sale-field select,
+.sale-field input {
+    width: 100%;
+}
+
+.sale-line-total {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    padding-bottom: 12px;
+    font-size: 14px;
+}
+
+.sale-line-total span {
+    color: #64748b;
+}
+
+.sale-remove {
+    padding: 12px;
+    color: #dc2626;
+    background: #fff5f5;
+    border: 1px solid #fecaca;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.sale-stock-hint {
+    grid-column: 1 / -1;
+    color: #64748b;
+}
+
+.sale-discount-field {
+    max-width: 280px;
+    margin-bottom: 25px;
+}
+
+.sale-discount-field input {
+    width: 100%;
+}
+
+.sale-summary {
+    max-width: 500px;
+    margin-bottom: 20px;
+}
+
+.sale-summary > div {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 12px 0;
+    font-size: 15px;
+}
+
+.sale-summary span {
+    color: #64748b;
+}
+
+.sale-summary .sale-grand-total {
+    margin-top: 10px;
+    padding-top: 18px;
+    border-top: 2px solid #e2e8f0;
+    font-size: 21px;
+}
+
+.sale-grand-total strong {
+    color: #2563eb;
+}
+
+.sale-submit {
+    background: #2563eb;
+    color: white;
+    border: none;
+    padding: 14px 25px;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.sale-submit:hover:not(:disabled) {
+    background: #1d4ed8;
+}
+
+.sale-page button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.sale-message {
+    padding: 14px 16px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+
+.sale-message.success {
+    color: #166534;
+    background: #dcfce7;
+}
+
+.sale-message.error {
+    color: #991b1b;
+    background: #fee2e2;
+}
+
+.sale-hint {
+    color: #b45309;
+    font-size: 14px;
+}
+
+.sale-result {
+    border-color: #86efac;
+}
+
+.sale-result-info {
+    margin-bottom: 20px;
+}
+
+.sale-result-items {
+    margin-bottom: 20px;
+}
+
+.sale-result-items > div {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 12px 0;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+@media (max-width: 800px) {
+    .sale-line {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .sale-remove {
+        width: 100%;
+    }
+}
+
+@media (max-width: 480px) {
+    .sale-card {
+        padding: 16px;
+    }
+
+    .sale-line {
+        grid-template-columns: 1fr;
+    }
+}
